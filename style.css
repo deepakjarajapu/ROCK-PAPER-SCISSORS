@@ -1,0 +1,97 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.bg{
+    background-image:radial-gradient( #2c003e, #000000);
+}
+
+.gamename{
+    background-color: rgb(79, 19, 117);
+    color:white;
+    padding: 1rem;
+    text-align: center;
+    font-family: serif;
+    font-weight: bold;
+
+}
+
+.handsign{
+    object-fit:cover;
+    height: 160px;
+    width: 160px;
+    border-radius:50%;    
+}
+.handsigns{
+    margin-top:5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:1rem;
+}
+.handsigncon{
+    padding: 0.5rem;
+    border-radius: 50%;
+
+}
+.handsigncon:hover{
+    background-color: rgb(255, 255, 255);
+}
+
+.score-sec{
+    background-color: green;
+    
+    color:white;
+    padding: 1rem;
+    text-align: center;
+    font-family: serif;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    margin-left: 40%;
+    margin-right: 40%;
+    border-radius:5rem;
+
+}
+.player{
+    margin: 1rem;
+}
+.msg{
+    background-color: rgb(199, 74, 70);
+    color:white;
+    padding: 2rem;
+    text-align: center;
+    font-family: serif;
+    display: inline;
+    border-radius:5rem;
+    font-size: 1.5rem;
+
+}
+
+
+.happy{
+    background-color: rgb(216, 184, 20);
+    color:black;
+    padding: 2rem;
+    text-align: center;
+    font-family: serif;
+    font-weight: bold;
+    display: inline;
+    border-radius:5rem;
+    font-size: 1.5rem;
+}
+.sad{
+    background-color: rgb(41, 123, 161);
+    color:black;
+    padding: 2rem;
+    text-align: center;
+    font-family: serif;
+    font-weight: bold;
+    display: inline;
+    border-radius:5rem;
+    font-size: 1.5rem;
+
+}
+
+.hide{
+    display: none;
+}
